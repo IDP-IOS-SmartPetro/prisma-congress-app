@@ -19,13 +19,15 @@ De modo a: Prestar um serviço de monitoramento ágil e de alto valor agregado.
 Da seguinte forma: Utilizando o botão de compartilhamento rápido presente no card do projeto.
 
 --- 
+
 *Esse segmento prioriza:* 
 
-Configuração de notificações
-Filtros
-Compartilhamento
+* Configuração de notificações
+* Filtros
+* Compartilhamento
 
 --- 
+
 
 # Segmento: Agentes e Servidores Públicos
 
@@ -51,11 +53,12 @@ Da seguinte forma: Através de etiquetas coloridas (tags) aplicadas automaticame
 
 *Esse segmento prioriza:*
 
-Filtros
-Resumos frequentes
-Histórico de propostas
+* Filtros
+* Resumos frequentes
+* Histórico de propostas
 
 ---
+
 
 
 # Segmento: Acadêmicos e Pesquisadores
@@ -76,11 +79,12 @@ Da seguinte forma: Alternando entre as abas "Resumo Didático" e "Texto na Ínte
 
 *Esse segmento prioriza:*
 
-Filtros
-Formato resumido dos conteúdos
-Compartilhamento
+* Filtros
+* Formato resumido dos conteúdos
+* Compartilhamento
 
 ---
+
 
 # Segmento: Cidadãos Engajados e Sociedade Civil
 
@@ -112,8 +116,8 @@ Da seguinte forma: Marcando o alerta de "Mudança de Etapa Decisiva" nas configu
 
 *Esse segmento prioriza:*
 
-Filtros
-Sugestão inteligente
-Pasta favoritos
-Notificações de marcos nos projetos
+* Filtros
+* Sugestão inteligente
+* Pasta favoritos
+* Notificações de marcos nos projetos
 
